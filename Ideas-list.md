@@ -23,3 +23,7 @@ While ann-benchmarks contains some datasets already, many other datasets are use
 ### Improve Code Quality and Test Coverage
 
 The current code structure consist of some very tight couplings between different mechanisms, for example how datasets, algorithmic parameters and result files are coupled with each other. In this project we try to identify ways to make it more loosely coupled,  improve reusability, improve documentation and add tests to the existing ones to improve code coverage.
+
+### Consider different benchmarking areas/applications of NN
+
+Nearest neighbor search is a key primitive in many applications. For some applications, for example outlier detection, it has been observed that setting up the NN algorithm to return fewer actual nearest neighbors shows better performance. In this project, we add support to outlier detection applications to ann benchmarks and benchmark the quality of individual NN algorithms in this area.
