@@ -2,7 +2,7 @@
 
 ### Improved Interactive Plots
 
-Ann-Benchmarks contains scripts that produce the interactive plots available at http://ann-benchmark.com. While interactive plots provide many advantages, such as displaying exact parameter settings used in individual runs, there are many ideas left unexplored.
+Ann-Benchmarks contains scripts that produce the interactive plots available at http://ann-benchmarks.com. While interactive plots provide many advantages, such as displaying exact parameter settings used in individual runs, there are many ideas left unexplored.
 
 A list of possible improvements:
 - Add error bars to the individual plotting points
