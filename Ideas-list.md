@@ -12,10 +12,6 @@ A list of possible improvements:
 
 Working on these suggestions can also yield to improvements and added feature to existent open-source charting libraries (we use https://www.chartjs.org).
 
-### Improve Performance
-
-Generating all plots for all experimental runs currently takes a **long** time. To improve on that, different formats of storing data should be explored and compared. We use HDF5, which seems to be a bottleneck. The project should also benchmark the existing approach to computing all metrics and find bottlenecks and improvements.
-
 ### Include New Datasets
 
 While ann-benchmarks contains some datasets already, many other datasets are used in the literature. This project explores inhowfar these datasets differ from the existing ones and includes possible new and interesting datasets. This project can also consist of a part where challenging, synthetic datasets are created.
